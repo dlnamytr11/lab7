@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Lab 7 – jQuery</title>
+    <link rel="stylesheet" href="style.css">
+
+    <!-- jQuery -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+    <!-- jQuery UI -->
+    <link rel="stylesheet" href="https://code.jquery.com/ui/1.13.2/themes/base/jquery-ui.css">
+    <script src="https://code.jquery.com/ui/1.13.2/jquery-ui.js"></script>
+
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+<nav class="menu">
+    <a href="#section-1">Секция 1</a>
+    <a href="#section-2">Секция 2</a>
+</nav>
+
+<h1 class="title">Лабораторная работа №7 — jQuery</h1>
+
+<!-- ======================= ВКЛАДКИ ======================= -->
+<section id="tabs">
+    <h2>Вкладки</h2>
+
+    <div class="tabs-container">
+        <div class="tabs">
+            <button class="tab-btn active" data-tab="tab-1">О нас</button>
+            <button class="tab-btn" data-tab="tab-2">Отзывы</button>
+            <button class="tab-btn" data-tab="tab-3">Контакты</button>
+        </div>
+
+        <div class="tab-content active" id="tab-1">
+            <p>Содержимое "О нас".</p>
+        </div>
+
+        <div class="tab-content" id="tab-2">
+            <p>Содержимое "Отзывы".</p>
+        </div>
+
+        <div class="tab-content" id="tab-3">
+            <p>Содержимое "Контакты".</p>
+        </div>
+    </div>
+</section>
+
+<!-- ======================= СЕКЦИИ ДЛЯ ПРОКРУТКИ ======================= -->
+<div id="section-1" class="section">Секция 1</div>
+<div id="section-2" class="section alt">Секция 2</div>
+
+<!-- ======================= AJAX ЦИТАТА ======================= -->
+<section id="quotes">
+    <h2>AJAX цитата</h2>
+    <button id="loadQuote">Загрузить цитату</button>
+
+    <blockquote id="quoteBox">
+        <p>Цитата появится здесь...</p>
+        <cite>Автор</cite>
+    </blockquote>
+</section>
+
+<!-- ======================= jQuery UI ======================= -->
+<section id="ui">
+    <h2>jQuery UI</h2>
+
+    <div id="draggable" class="ui-widget-content">
+        <p>Перетащи меня</p>
+    </div>
+
+    <p>Выбери дату:</p>
+    <input type="text" id="datepicker">
+</section>
+
+</body>
+</html>

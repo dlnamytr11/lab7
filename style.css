@@ -1,0 +1,152 @@
+/* ===== Общие стили ===== */
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: #f0f2f5;
+    margin: 0;
+    padding: 0;
+    color: #333;
+    text-align: center; /* исправлено выравнивание */
+}
+
+h1, h2 {
+    margin-top: 30px;
+    font-weight: 600;
+}
+
+section {
+    margin: 40px auto;
+    max-width: 900px;
+    background: #fff;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 8px 18px rgba(0,0,0,0.12);
+}
+
+/* ===== Меню ===== */
+.menu {
+    background: #20232a;
+    padding: 12px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.menu a {
+    color: #61dafb;
+    margin: 0 20px;
+    text-decoration: none;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+.menu a:hover {
+    color: white;
+}
+
+/* ===== Секции 1 и 2 ===== */
+.section {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 36px;
+    font-weight: bold;
+    border-radius: 15px;
+    margin-bottom: 20px;
+}
+
+.section {
+    background: linear-gradient(135deg, #a0c4ff, #bdb2ff);
+}
+.section.alt {
+    background: linear-gradient(135deg, #ffadad, #ffd6a5);
+}
+
+/* ===== ВКЛАДКИ ===== */
+.tabs-container {
+    text-align: center;
+}
+
+.tabs {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+}
+
+.tab-btn {
+    padding: 12px 25px;
+    cursor: pointer;
+    background: #e4e6eb;
+    border: none;
+    border-radius: 30px;
+    font-size: 16px;
+    transition: 0.25s;
+}
+
+.tab-btn:hover {
+    background: #d8dadf;
+}
+
+.tab-btn.active {
+    background: #007bff;
+    color: white;
+    box-shadow: 0 4px 10px rgba(0,123,255,0.3);
+}
+
+.tab-content {
+    display: none;
+    text-align: center;
+}
+
+.tab-content.active {
+    display: block;
+    padding: 15px 0;
+}
+
+/* ===== AJAX блок ===== */
+#quoteBox {
+    background: #f8f9fa;
+    padding: 20px;
+    border-left: 5px solid #007bff;
+    border-radius: 10px;
+    margin-top: 15px;
+}
+
+#loadQuote {
+    padding: 12px 25px;
+    font-size: 16px;
+    background: #007bff;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    cursor: pointer;
+    transition: 0.25s;
+}
+
+#loadQuote:hover {
+    background: #0056b3;
+}
+
+/* ===== jQuery UI ===== */
+#draggable {
+    width: 180px;
+    padding: 15px;
+    background: white;
+    border-radius: 12px;
+    border: 1px solid #ccc;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+    cursor: grab;
+    margin: 15px auto;
+}
+
+#datepicker {
+    padding: 12px 15px;
+    margin-top: 10px;
+    border-radius: 10px;
+    border: 1px solid #aaa;
+    font-size: 16px;
+    width: 200px;
+}
